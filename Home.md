@@ -11,3 +11,6 @@ https://reactjs.org/docs/conditional-rendering.html
 
 Array map slicing;<br>
 https://stackoverflow.com/questions/34883068/how-to-get-first-n-number-of-elements-from-an-array
+
+Hooks;<br>
+https://css-tricks.com/intro-to-react-hooks/
