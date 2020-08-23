@@ -8,3 +8,6 @@ https://cssninja.io/blog/post/avatar-card
 
 Conditional Rendering;<br>
 https://reactjs.org/docs/conditional-rendering.html
+
+Array map slicing;<br>
+https://stackoverflow.com/questions/34883068/how-to-get-first-n-number-of-elements-from-an-array
