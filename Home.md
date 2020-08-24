@@ -14,3 +14,6 @@ https://stackoverflow.com/questions/34883068/how-to-get-first-n-number-of-elemen
 
 Hooks;<br>
 https://css-tricks.com/intro-to-react-hooks/
+
+OAuth;<br>
+https://www.tutorialspoint.com/firebase/firebase_github_authentication.htm
