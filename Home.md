@@ -15,6 +15,7 @@ https://stackoverflow.com/questions/34883068/how-to-get-first-n-number-of-elemen
 Hooks;<br>
 https://css-tricks.com/intro-to-react-hooks/<br>
 https://rangle.io/blog/simplifying-controlled-inputs-with-hooks/<br>
+https://thoughtbot.com/blog/using-redux-with-react-hooks<br>
 
 OAuth;<br>
 https://www.tutorialspoint.com/firebase/firebase_github_authentication.htm
