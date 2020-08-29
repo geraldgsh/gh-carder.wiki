@@ -23,3 +23,6 @@ https://www.tutorialspoint.com/firebase/firebase_github_authentication.htm
 Passing props in components test;<br>
 https://stackoverflow.com/questions/61465031/react-testing-axios-get-request-in-componentdidmount-using-jest<br>
 https://stackoverflow.com/questions/42509091/testing-for-component-props-is-undefined-with-enzyme-in-reactjs<br>
+
+Lifecycle test;<br>
+https://enzymejs.github.io/enzyme/docs/api/selector.html<br>
