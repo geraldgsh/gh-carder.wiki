@@ -17,8 +17,9 @@ https://css-tricks.com/intro-to-react-hooks/<br>
 https://rangle.io/blog/simplifying-controlled-inputs-with-hooks/<br>
 https://thoughtbot.com/blog/using-redux-with-react-hooks<br>
 
+OAuth;<br>
+https://www.tutorialspoint.com/firebase/firebase_github_authentication.htm
+
 Passing props in components test;<br>
 https://stackoverflow.com/questions/61465031/react-testing-axios-get-request-in-componentdidmount-using-jest<br>
 https://stackoverflow.com/questions/42509091/testing-for-component-props-is-undefined-with-enzyme-in-reactjs<br>
-OAuth;<br>
-https://www.tutorialspoint.com/firebase/firebase_github_authentication.htm
