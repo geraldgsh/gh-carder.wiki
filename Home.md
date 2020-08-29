@@ -36,3 +36,4 @@ https://github.com/facebook/jest/issues/3094<br>
 
 Redux store test setup;<br>
 https://github.com/vercel/next.js/issues/8145<br>
+https://codeburst.io/deliberate-practice-what-i-learned-from-reading-redux-mock-store-8d2d79a4b24d<br>
