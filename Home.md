@@ -33,3 +33,6 @@ https://www.robinwieruch.de/react-testing-library<br>
 Mock CSS for Jest;<br>
 https://jestjs.io/docs/en/webpack<br>
 https://github.com/facebook/jest/issues/3094<br>
+
+Redux store test setup;<br>
+https://github.com/vercel/next.js/issues/8145<br>
