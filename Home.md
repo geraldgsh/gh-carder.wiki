@@ -26,3 +26,6 @@ https://stackoverflow.com/questions/42509091/testing-for-component-props-is-unde
 
 Lifecycle test;<br>
 https://enzymejs.github.io/enzyme/docs/api/selector.html<br>
+
+Render Test;<br>
+https://www.robinwieruch.de/react-testing-library<br>
