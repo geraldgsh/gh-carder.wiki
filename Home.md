@@ -44,3 +44,6 @@ https://codeburst.io/deliberate-practice-what-i-learned-from-reading-redux-mock-
 
 Reducer Test;<br>
 https://www.digitalocean.com/community/tutorials/react-testing-redux-reducers<br>
+
+Debug Redux store;<br>
+[SO](https://stackoverflow.com/questions/34373462/while-debugging-can-i-have-access-to-the-redux-store-from-the-browser-console)<br>
